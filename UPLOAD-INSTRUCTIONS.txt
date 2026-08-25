@@ -1,0 +1,19 @@
+CLOUDFLARE PAGES UPLOAD INSTRUCTIONS
+
+1. Extract this ZIP file.
+2. Open your GitHub repository named TJ.
+3. Click "uploading an existing file" or Add file > Upload files.
+4. Upload everything inside this folder—not the ZIP itself.
+5. Confirm that index.html, styles.css, script.js, and the assets folder appear at the repository root.
+6. Commit the files to the main branch.
+7. In Cloudflare, open Workers & Pages > Create application > Pages > Connect to Git.
+8. Select the TJ repository.
+9. Use these settings:
+   Production branch: main
+   Framework preset: None
+   Build command: exit 0
+   Build output directory: .
+   Root directory: leave blank
+10. Click Save and Deploy.
+
+The finished address will use your chosen project name followed by .pages.dev.
